@@ -1257,23 +1257,88 @@ img {
 }
 /* Подвал сайта (Footer) styles end */
 
-/* Адаптивность под планшеты и смартфоны */
-@media screen and (max-width: 1024px) {
+@media screen and (max-width: 1160px) {
+  .intro .wrapper,
   .about__wrapper,
-  .sprint__wrapper {
-    flex-direction: column;
-    text-align: left;
+  .cases__list,
+  .sprint__top,
+  .sprint__wrapper,
+  .articles__header,
+  .articles__grid,
+  .articles__footer {
+    max-width: 100%;
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
   .case-card {
-    flex-direction: column;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
   }
 
   .case-card__media,
   .case-card__info {
     width: 100%;
-    max-width: 100%;
+  }
+
+  .sprint__content,
+  .sprint__pic {
+    width: 48%;
     height: auto;
+  }
+
+  .articles__grid {
+    height: auto;
+  }
+
+  .article-card {
+    width: calc(33.333% - 22px);
+    height: auto;
+    min-height: 380px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .about__wrapper {
+    flex-direction: column;
+    height: auto;
+    gap: 40px;
+  }
+
+  .about__text,
+  .about__pic,
+  .about__pic img {
+    width: 100%;
+    max-width: 470px;
+    height: auto;
+  }
+
+  .case-card {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .case-card__media {
+    height: 320px;
+    order: -1; /* на планшетах и телефонах картинка всегда сверху карточки */
+  }
+
+  .case-card__info {
+    height: auto;
+    padding: 36px 28px;
+    gap: 28px;
+  }
+
+  .sprint__wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sprint__content,
+  .sprint__pic {
+    width: 100%;
+    max-width: 560px;
   }
 
   .articles__grid {
@@ -1284,6 +1349,12 @@ img {
   .article-card {
     width: 100%;
     max-width: 480px;
+    min-height: 320px;
+  }
+
+  .team__stage {
+    height: auto;
+    padding: 40px 20px;
   }
 
   .team__avatar {
@@ -1300,6 +1371,7 @@ img {
   .header__wrapper {
     flex-direction: column;
     gap: 20px;
+    padding-top: 24px;
   }
 
   .header__item {
@@ -1307,36 +1379,92 @@ img {
   }
 
   .intro {
-    padding-top: 60px;
-    min-height: auto;
+    height: auto;
+    padding-top: 48px;
+    padding-bottom: 40px;
+  }
+
+  .intro .wrapper {
+    gap: 48px;
   }
 
   .intro__title,
+  .about__title,
   .sprint__title,
   .articles__title,
   .footer__title {
-    font-size: 34px;
+    font-size: 32px;
   }
 
   .intro__title-accent,
   .sprint__title-accent {
-    font-size: 36px;
+    font-size: 34px;
+  }
+
+  .case-card__title {
+    font-size: 24px;
   }
 
   .intro__circles {
-    justify-content: center;
-    padding-right: 0;
+    align-self: center;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  .about,
+  .articles {
+    padding: 70px 0;
+  }
+
+  .sprint {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .team {
+    padding: 40px 0 80px;
   }
 
   .team__center {
-    width: 320px;
-    height: 320px;
-    padding: 30px;
+    width: 310px;
+    height: 310px;
+    padding: 28px;
+  }
+
+  .team__title {
+    font-size: 24px;
+  }
+
+  .team__desc {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .footer {
+    min-height: auto;
+    padding: 80px 0 60px;
+  }
+
+  .footer__decor-yellow,
+  .footer__decor-ring {
+    opacity: 0.25; 
+  }
+
+  .footer__cta {
+    margin-bottom: 80px;
   }
 
   .footer__bottom {
     flex-direction: column;
     gap: 40px;
+  }
+
+  .footer__col--address,
+  .footer__col--links {
+    width: 100%;
+    min-height: auto;
+    gap: 24px;
   }
 
   .footer__socials {
